@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 222" role="img" aria-label="How IndiPulse works: NSE, BSE and SEBI sources, async workers every 5 minutes, SQLite holding 230+ IPOs, budget and rate limits (under 3 dollars across 480+ calls), Claude API summaries and red-flag checks, figures and quotes verified in code against the prospectus, then an invite-only web app in English, Hindi and Gujarati. 66 tests gate every deploy.">
+  <style>@keyframes is0{0%{opacity:0}2.28%{opacity:0}4.28%{opacity:1}95%{opacity:1}100%{opacity:0}}.s0{animation-name:is0}@keyframes is1{0%{opacity:0}12.42%{opacity:0}14.42%{opacity:1}95%{opacity:1}100%{opacity:0}}.s1{animation-name:is1}@keyframes is2{0%{opacity:0}22.57%{opacity:0}24.57%{opacity:1}95%{opacity:1}100%{opacity:0}}.s2{animation-name:is2}@keyframes is3{0%{opacity:0}32.71%{opacity:0}34.71%{opacity:1}95%{opacity:1}100%{opacity:0}}.s3{animation-name:is3}@keyframes is4{0%{opacity:0}42.86%{opacity:0}44.86%{opacity:1}95%{opacity:1}100%{opacity:0}}.s4{animation-name:is4}@keyframes is5{0%{opacity:0}53.00%{opacity:0}55.00%{opacity:1}95%{opacity:1}100%{opacity:0}}.s5{animation-name:is5}@keyframes is6{0%{opacity:0}78.55%{opacity:0}80.55%{opacity:1}95%{opacity:1}100%{opacity:0}}.s6{animation-name:is6}@keyframes ipz{0%,55%{opacity:0}56%,69%{opacity:1}70%,100%{opacity:0}}.on{opacity:0;animation-duration:10s;animation-iteration-count:infinite;animation-timing-function:linear}.pz{animation-name:ipz}@media (prefers-reduced-motion:reduce){.on{animation:none}.s0,.s1,.s2,.s3,.s4{opacity:1}.tok{display:none}}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}.k{font-size:11px;letter-spacing:1px;fill:#4c587a}.k2{font-size:11px;letter-spacing:1px;font-weight:700;fill:#a85d00}.l{font-size:15px;text-anchor:middle;fill:#26304f}.c{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;font-size:13.5px;text-anchor:middle;fill:#4c587a}.t{font-size:11px;letter-spacing:1.4px;text-anchor:middle;font-weight:600;fill:#a85d00}.b{fill:#ffffff;stroke:#b4bdd9;stroke-width:1.5}.h{fill:none;stroke:#a85d00;stroke-width:2.2}.a{stroke:#8791b3;stroke-width:1.6;stroke-linecap:round;marker-end:url(#iarr)}</style>
+  <defs>
+    <linearGradient id="ibg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f9fd"/>
+      <stop offset="1" stop-color="#e9edf8"/>
+    </linearGradient>
+    <marker id="iarr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1.5 L9 5 L1 8.5 Z" fill="#8791b3"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="222" rx="18" fill="url(#ibg)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="220.5" rx="17.25" fill="none" stroke="#d3d9ea" stroke-width="1.5"/>
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="1.6" fill="#4c587a">
+    <text x="40" y="46">EXCHANGE DATA IN, VERIFIED IPO RESEARCH OUT  ·  FASTAPI</text>
+    <text x="1240" y="46" text-anchor="end">66 TESTS GATE EVERY DEPLOY  ·  AUTO ROLLBACK</text>
+  </g>
+  <path d="M191.0 128.0 H211.3" class="a"/>
+  <path d="M366.3 128.0 H386.7" class="a"/>
+  <path d="M541.7 128.0 H562.0" class="a"/>
+  <path d="M717.0 128.0 H737.3" class="a"/>
+  <path d="M892.3 128.0 H912.7" class="a"/>
+  <path d="M1067.7 128.0 H1088.0" class="a"/>
+  <g class="tok" opacity="0">
+    <circle r="12" fill="#a85d00" fill-opacity="0.22"/>
+    <circle r="5" fill="#a85d00"/>
+    <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" path="M40 128.0 H1240" keyPoints="0;0.7922;0.7922;1;1" keyTimes="0;0.55;0.7;0.85;1"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.02;0.82;0.87;1"/>
+  </g>
+  <rect x="40.0" y="100" width="148" height="56" rx="12" class="b"/>
+  <rect class="on s0 h" x="40.0" y="100" width="148" height="56" rx="12"/>
+  <text x="53.0" y="119" class="m k">01</text>
+  <text class="on s0 m k2" x="53.0" y="119">01</text>
+  <text x="114.0" y="140" class="m l">sources</text>
+  <text x="114.0" y="180" class="c">NSE, BSE, SEBI</text>
+  <rect x="215.3" y="100" width="148" height="56" rx="12" class="b"/>
+  <rect class="on s1 h" x="215.3" y="100" width="148" height="56" rx="12"/>
+  <text x="228.3" y="119" class="m k">02</text>
+  <text class="on s1 m k2" x="228.3" y="119">02</text>
+  <text x="289.3" y="140" class="m l">async workers</text>
+  <text x="289.3" y="180" class="c">every 5 minutes</text>
+  <rect x="390.7" y="100" width="148" height="56" rx="12" class="b"/>
+  <rect class="on s2 h" x="390.7" y="100" width="148" height="56" rx="12"/>
+  <text x="403.7" y="119" class="m k">03</text>
+  <text class="on s2 m k2" x="403.7" y="119">03</text>
+  <text x="464.7" y="140" class="m l">SQLite</text>
+  <text x="464.7" y="180" class="c">230+ IPOs</text>
+  <rect x="566.0" y="100" width="148" height="56" rx="12" class="b"/>
+  <rect class="on s3 h" x="566.0" y="100" width="148" height="56" rx="12"/>
+  <text x="579.0" y="119" class="m k">04</text>
+  <text class="on s3 m k2" x="579.0" y="119">04</text>
+  <text x="640.0" y="140" class="m l">budget + limits</text>
+  <text x="640.0" y="180" class="c">under $3 across</text>
+  <text x="640.0" y="198" class="c">480+ calls</text>
+  <rect x="741.3" y="100" width="148" height="56" rx="12" class="b"/>
+  <rect class="on s4 h" x="741.3" y="100" width="148" height="56" rx="12"/>
+  <text x="754.3" y="119" class="m k">05</text>
+  <text class="on s4 m k2" x="754.3" y="119">05</text>
+  <text x="815.3" y="140" class="m l">Claude API</text>
+  <text x="815.3" y="180" class="c">summaries +</text>
+  <text x="815.3" y="198" class="c">red-flag checks</text>
+  <rect x="916.7" y="100" width="148" height="56" rx="12" class="b"/>
+  <rect class="on s5 h" x="916.7" y="100" width="148" height="56" rx="12"/>
+  <text x="929.7" y="119" class="m k">06</text>
+  <text class="on s5 m k2" x="929.7" y="119">06</text>
+  <text x="990.7" y="140" class="m l">verify</text>
+  <text x="990.7" y="180" class="c">figures + quotes</text>
+  <text x="990.7" y="198" class="c">vs the prospectus</text>
+  <rect x="1092.0" y="100" width="148" height="56" rx="12" class="b"/>
+  <rect class="on s6 h" x="1092.0" y="100" width="148" height="56" rx="12"/>
+  <text x="1105.0" y="119" class="m k">07</text>
+  <text class="on s6 m k2" x="1105.0" y="119">07</text>
+  <text x="1166.0" y="140" class="m l">web app</text>
+  <text x="1166.0" y="180" class="c">English, Hindi,</text>
+  <text x="1166.0" y="198" class="c">Gujarati</text>
+  <text x="990.7" y="88" class="m t">CHECKED IN CODE</text>
+  <text x="1166.0" y="88" class="m t">INVITE-ONLY</text>
+  <path class="on s5" d="M1036.7 116 l4.5 4.5 l8.5 -10" fill="none" stroke="#a85d00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
