@@ -1,85 +1,77 @@
-<h1 align="center">Hi, I'm Bhagirath 👋</h1>
-<h4 align="center">AI Engineer · Full-Stack Developer </h4>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img alt="Bhagirath Parmar, Python Developer, Generative AI and LLM applications. An agent loop runs beside the name: plan, retrieve, act, evaluate, retry." src="./assets/hero-light.svg" width="100%">
+</picture>
 
-<div align="center">
+I build and run Generative AI applications end to end: LangGraph agents, RAG and test-driven LLM evaluation, plus the FastAPI services, CI/CD and Linux infrastructure they run on. MSc Computer Science with Distinction from the University of Dundee, after a first degree in chemistry.
 
-[![GitHub followers](https://img.shields.io/github/followers/bhagirathsinhp?style=social)](https://github.com/bhagirathsinhp)
-[![Profile views](https://komarev.com/ghpvc/?username=bhagirathsinhp&color=4C9F70&style=flat&label=Profile+Views)](https://github.com/bhagirathsinhp)
-[![Years Badge](https://badges.strrl.dev/years/bhagirathsinhp?color=4C9F70)](https://github.com/bhagirathsinhp)
+**Open to** Python and Generative AI roles, remote or with relocation. Available immediately.
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark.svg">
+  <img alt="By the numbers: 230+ IPOs covered by IndiPulse, 66 tests gate every deploy, 28 containers run day to day, under 3 dollars total AI spend across 480+ calls." src="./assets/numbers-light.svg" width="100%">
+</picture>
 
----
+## What I'm building now
 
-<img align="right" alt="Developer working" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+The code for these is private. I'm happy to walk through any of them.
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="40"> **WHO AM I?**
+**IndiPulse** · live, invite-only · `FastAPI` `asyncio` `SQLite` `Claude API` `Docker`<br>
+A research app that explains Indian IPOs in plain English, Hindi and Gujarati. Background workers pull NSE, BSE and SEBI data every five minutes. Summaries and red-flag checks are written with the Claude API, and every figure and quote is verified in code against the prospectus. Each push runs 66 tests in an isolated container and rolls back on a failed health check.
 
-```python
-class AIEngineer:
-    def __init__(self):
-        self.name       = "Bhagirath"
-        self.location   = "Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿"
-        self.education  = "MSc Computer Science — Distinction"
-        self.background = ["Chemistry → CS", "Full-Stack → AI"]
+**Agentic Prompt Engineering Platform** · `LangGraph` `Pinecone` `Redis` `LangSmith`<br>
+A LangGraph agent that turns a rough idea into a tested, structured prompt in seven stages, with human-in-the-loop pauses and Redis checkpointing. Normal, edge-case and prompt-injection tests are written before drafting, then graded by code checks and a cross-provider LLM judge that must cite evidence.
 
-    def current_focus(self):
-        return [
-            "Agentic AI architectures & LLM orchestration",
-            "RAG pipelines: LangChain, ChromaDB, vector stores",
-            "Production AI engineering: FastAPI, observability, MCP",
-        ]
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg">
+  <img alt="The seven stages of the Agentic Prompt Engineering Platform: interview, retrieve, design tests, draft, evaluate (a blocking gate), human review (a pause with a Redis checkpoint), archive." src="./assets/pipeline-light.svg" width="100%">
+</picture>
 
-engineer = AIEngineer()
-print(engineer.current_focus())
-```
+**Self-hosted DevOps platform** · `Ubuntu Server` `Docker Compose` `Authentik` `Cloudflare` `Tailscale`<br>
+28 containers in 14 Compose stacks, with single sign-on in front of 13 services, remote access with zero open ports, monitoring with push alerts, nightly backups and a disaster-recovery runbook.
 
----
+## Open source on this profile
 
-## 🛠️ Primary Stack
-###### My go-to stack for AI-powered, production-grade applications.
+**[Metadata Extraction Agent](https://github.com/bhagirathsinhp/metadata-agent)** · `FastAPI` `Transformers` `Pydantic` `SQLite`<br>
+A microservice that turns PDFs, Word files, web pages and YouTube transcripts into structured JSON: summary, keywords, named entities, language and dates. Includes SSRF-safe URL ingestion, SQLite search, health and metrics endpoints, and tests.
 
-[![Primary Stack](https://skillicons.dev/icons?i=python,fastapi,flask,aws,docker,mysql,git,github,linux,vscode,js,css,html&theme=light&perline=15)](https://skillicons.dev)
+**[DiaCraft](https://github.com/bhagirathsinhp/diacraft-AI-diagram-generator)** · MSc dissertation · `Flask` `OpenAI` `PlantUML` · [live demo](https://diacraft-ai-diagram-generator.onrender.com)<br>
+Describe a system in plain English and get UML back. Covers ten diagram types, from class and sequence to ER and deployment, with accuracy improved over the baseline through prompt engineering, fine-tuning and structured testing.
 
-<hr/>
+**[Video streaming platform](https://github.com/bhagirathsinhp/video-streaming-project)** · MSc team project of five · `Python` `AWS` `Docker` `GitHub Actions`<br>
+A course and video streaming platform built as microservices. I developed the backend services for authentication, media metadata and watchlists, with video on S3, data in DynamoDB and automated test and build runs.
 
-## 🤖 AI Stack
-###### LLMs, RAG architectures and agentic pipelines in production.
+## Agent framework labs
 
-`LangChain` · `LangGraph` · `CrewAI` · `AutoGen` · `OpenAI SDK` · `Anthropic SDK` · `Claude Code` · `Codex CLI` . `MCP` · `ChromaDB` · `Pinecone` · `Prompt Engineering` · `NLP` · `RAG`
+Working code from learning each major agent framework hands-on.
 
-<hr/>
+| Framework | What's inside |
+| :-- | :-- |
+| [LangGraph](https://github.com/bhagirathsinhp/LangGraph-Projects) | Sidekick, a worker and evaluator loop with Playwright browser tools and memory |
+| [OpenAI Agents SDK](https://github.com/bhagirathsinhp/OpenAI-SDK) | A deep research pipeline with planner, search, writer and email agents, plus handoffs and an SDR outreach project |
+| [CrewAI](https://github.com/bhagirathsinhp/CrewAI-Projects) | Crews for an engineering team, financial research, stock picking and debate |
+| [AutoGen](https://github.com/bhagirathsinhp/AutoGen-Projects) | A creator agent that writes and registers new agents on a distributed gRPC runtime |
+| [Fundamentals](https://github.com/bhagirathsinhp/Agentic-Projects) | Professionally You, a Gradio chatbot that answers career questions on my behalf using tool calls |
 
-## 📊 GitHub Stats
+## Toolbox
 
-<div align="center">
+| | |
+| :-- | :-- |
+| **Generative AI** | LangChain · LangGraph · LangSmith · RAG · LLM-as-a-judge and adversarial testing · OpenAI, Claude and Gemini APIs · CrewAI · AutoGen · Pinecone |
+| **Backend** | Python · FastAPI · Flask · Pydantic · asyncio · REST APIs · SQL · MySQL · SQLite · Redis · JavaScript |
+| **Cloud and DevOps** | AWS (S3, DynamoDB) · Docker · Docker Compose · GitHub Actions · Cloudflare |
+| **Linux and infrastructure** | Ubuntu Server · Bash · systemd · Nginx · iptables · Tailscale |
+| **Security and testing** | OAuth2 / OIDC single sign-on · TLS · CSRF and CSP · pytest |
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=bhagirathsinhp&theme=tokyonight&short_numbers=true)](https://git.io/streak-stats)
+## Background
 
-[![Profile Details](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhagirathsinhp&theme=tokyonight)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+- **MSc Computer Science, Distinction** · University of Dundee · 2024 to 2025
+- **Software Engineering Intern** · Computer Science Department, University of Dundee · May to Aug 2024<br>Built Python backend services and REST APIs for the department's coursework and assessment portal, with Docker and GitHub Actions.
+- **Web Development Tutor** · AFBE-UK Scotland · 2024 to 2025
+- **BSc Chemistry** · Bhakta Kavi Narsinh Mehta University · 2019 to 2023
 
-<a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=bhagirathsinhp&theme=tokyonight" height="180"/>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bhagirathsinhp&theme=tokyonight" height="180"/>
-</a>
+## Get in touch
 
-</div>
-
-<hr/>
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/bhagirath-parmar-385865269/" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:123shivaay@gmail.com" target="_blank">
-    <img alt="Email" src="https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/bhagirathsinhp" target="_blank">
-    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.x.com/bhagirathsinh__" target="_blank">
-    <img alt="X" src="https://img.shields.io/badge/X-%231DA1F2.svg?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhagirathparmar-dev)
+[![Email](https://img.shields.io/badge/Email-A85D00?style=flat-square&logo=gmail&logoColor=white)](mailto:bhagi.parmar098@gmail.com)
+[![X](https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/bhagirathsinh__)
