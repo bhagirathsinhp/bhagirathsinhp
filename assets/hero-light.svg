@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="Bhagirath Parmar, Python Developer, Generative AI and LLM applications. An agent loop runs beside the name: plan, retrieve, act, evaluate, retry.">
+  <style>@keyframes hplan{0.00%{opacity:0}3.03%{opacity:0}5.53%{opacity:1}10.53%{opacity:1}16.53%{opacity:0}54.91%{opacity:0}57.41%{opacity:1}62.41%{opacity:1}68.41%{opacity:0}100.00%{opacity:0}}@keyframes hretr{0.00%{opacity:0}15.74%{opacity:0}18.24%{opacity:1}23.24%{opacity:1}29.24%{opacity:0}100.00%{opacity:0}}@keyframes heval{0.00%{opacity:0}28.28%{opacity:0}30.78%{opacity:1}35.78%{opacity:1}41.78%{opacity:0}80.16%{opacity:0}82.66%{opacity:1}87.66%{opacity:1}93.66%{opacity:0}100.00%{opacity:0}}@keyframes hact{0.00%{opacity:0}67.62%{opacity:0}70.12%{opacity:1}75.12%{opacity:1}81.12%{opacity:0}100.00%{opacity:0}}@keyframes hend{0%{opacity:0}86.00%{opacity:0}88.00%{opacity:1}96%{opacity:1}100%{opacity:0}}@keyframes hrot{0%{opacity:0;transform:translateY(9px)}3%{opacity:1;transform:translateY(0)}22%{opacity:1;transform:translateY(0)}25%{opacity:0;transform:translateY(-9px)}100%{opacity:0;transform:translateY(-9px)}}@keyframes hdash{to{stroke-dashoffset:-22}}.hl{opacity:0;animation-duration:11s;animation-iteration-count:infinite;animation-timing-function:linear}.hl-plan{animation-name:hplan}.hl-retr{animation-name:hretr}.hl-act{animation-name:hact}.hl-eval{animation-name:heval}.hl-end{animation-name:hend}.rot{opacity:0;animation:hrot 12s infinite}.r0{animation-delay:0s}.r1{animation-delay:3s}.r2{animation-delay:6s}.r3{animation-delay:9s}.loop{animation:hdash 1.6s linear infinite}@media (prefers-reduced-motion:reduce){.hl,.rot,.loop{animation:none}.hl-plan,.r0{opacity:1}.tok{display:none}}</style>
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f9fd"/>
+      <stop offset="1" stop-color="#e9edf8"/>
+    </linearGradient>
+    <pattern id="hdots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#0c1222" fill-opacity="0.10"/>
+    </pattern>
+    <linearGradient id="hfade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.75" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="hm"><rect width="1280" height="320" fill="url(#hfade)"/></mask>
+    <radialGradient id="hglow" cx="1000" cy="170" r="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a85d00" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#a85d00" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="harr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1.5 L9 5 L1 8.5 Z" fill="#8791b3"/>
+    </marker>
+    <marker id="harrA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1.5 L9 5 L1 8.5 Z" fill="#a85d00"/>
+    </marker>
+    <clipPath id="hclip"><rect width="1280" height="320" rx="18"/></clipPath>
+  </defs>
+  <rect width="1280" height="320" rx="18" fill="url(#hbg)"/>
+  <g clip-path="url(#hclip)">
+    <rect width="1280" height="320" fill="url(#hdots)" mask="url(#hm)"/>
+    <rect width="1280" height="320" fill="url(#hglow)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1278.5" height="318.5" rx="17.25" fill="none" stroke="#d3d9ea" stroke-width="1.5"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+    <text x="64" y="86" font-size="15" letter-spacing="2.2" fill="#a85d00" font-weight="600">PYTHON DEVELOPER  ·  GENERATIVE AI &amp; LLM APPLICATIONS</text>
+    <text x="64" y="239" font-size="22" fill="#a85d00" font-weight="600">&gt;</text>
+    <text class="rot r0" x="90" y="238" font-size="21" fill="#0f1730">LangGraph agents</text>
+    <text class="rot r1" x="90" y="238" font-size="21" fill="#0f1730">RAG pipelines</text>
+    <text class="rot r2" x="90" y="238" font-size="21" fill="#0f1730">LLM evaluation and test gates</text>
+    <text class="rot r3" x="90" y="238" font-size="21" fill="#0f1730">FastAPI services in Docker</text>
+    <text x="64" y="284" font-size="14" letter-spacing="0.4" fill="#4c587a">Kodinar, India  ·  Open to remote and relocation</text>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+    <text x="62" y="154" font-size="62" font-weight="700" letter-spacing="-1.2" fill="#0f1730">Bhagirath Parmar</text>
+    <text x="64" y="200" font-size="22" fill="#4c587a">I build, test and run</text>
+  </g>
+
+  <g fill="none" stroke="#8791b3" stroke-width="1.6" stroke-linecap="round">
+    <path d="M756 170 H779" marker-end="url(#harr)"/>
+    <path d="M893 170 C922 170 916 105 944 105" marker-end="url(#harr)"/>
+    <path d="M893 170 C922 170 916 235 944 235" marker-end="url(#harr)"/>
+    <path d="M1058 105 C1087 105 1078 170 1104 170" marker-end="url(#harr)"/>
+    <path d="M1058 235 C1087 235 1078 170 1104 170" marker-end="url(#harr)"/>
+    <path d="M1218 170 H1236" marker-end="url(#harr)"/>
+    <path class="loop" d="M1161 150 Q998 -34 838 149" stroke="#a85d00" stroke-dasharray="5 6" marker-end="url(#harrA)"/>
+  </g>
+  <text x="998" y="43" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1" text-anchor="middle" fill="#a85d00">retry</text>
+
+  <g class="tok" opacity="0">
+    <circle r="13" fill="#a85d00" fill-opacity="0.22"/>
+    <circle r="5.5" fill="#a85d00"/>
+    <animateMotion dur="11s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.88;1" path="M748 170 L893 170 C922 170 916 105 944 105 L1058 105 C1087 105 1078 170 1104 170 L1161 170 L1161 150 Q998 -34 838 149 L836 170 L893 170 C922 170 916 235 944 235 L1058 235 C1087 235 1078 170 1104 170 L1246 170"/>
+    <animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.02;0.87;0.91;1"/>
+  </g>
+
+  <circle cx="748" cy="170" r="6" fill="#a85d00"/>
+  <circle cx="1246" cy="170" r="7" fill="#ffffff" stroke="#8791b3" stroke-width="1.6"/>
+  <circle class="hl hl-end" cx="1246" cy="170" r="7" fill="#a85d00"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" text-anchor="middle">
+    <rect x="781" y="152" width="110" height="36" rx="18" fill="#ffffff" stroke="#b4bdd9" stroke-width="1.5"/>
+    <text x="836" y="175" fill="#26304f">plan</text>
+    <g class="hl hl-plan">
+      <rect x="781" y="152" width="110" height="36" rx="18" fill="#a85d00"/>
+      <text x="836" y="175" fill="#ffffff" font-weight="600">plan</text>
+    </g>
+    <rect x="946" y="87" width="110" height="36" rx="18" fill="#ffffff" stroke="#b4bdd9" stroke-width="1.5"/>
+    <text x="1001" y="110" fill="#26304f">retrieve</text>
+    <g class="hl hl-retr">
+      <rect x="946" y="87" width="110" height="36" rx="18" fill="#a85d00"/>
+      <text x="1001" y="110" fill="#ffffff" font-weight="600">retrieve</text>
+    </g>
+    <rect x="946" y="217" width="110" height="36" rx="18" fill="#ffffff" stroke="#b4bdd9" stroke-width="1.5"/>
+    <text x="1001" y="240" fill="#26304f">act</text>
+    <g class="hl hl-act">
+      <rect x="946" y="217" width="110" height="36" rx="18" fill="#a85d00"/>
+      <text x="1001" y="240" fill="#ffffff" font-weight="600">act</text>
+    </g>
+    <rect x="1106" y="152" width="110" height="36" rx="18" fill="#ffffff" stroke="#b4bdd9" stroke-width="1.5"/>
+    <text x="1161" y="175" fill="#26304f">evaluate</text>
+    <g class="hl hl-eval">
+      <rect x="1106" y="152" width="110" height="36" rx="18" fill="#a85d00"/>
+      <text x="1161" y="175" fill="#ffffff" font-weight="600">evaluate</text>
+    </g>
+  </g>
+</svg>
