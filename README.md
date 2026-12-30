@@ -7,17 +7,17 @@ I build and run Generative AI applications end to end: LangGraph agents, RAG and
 
 **Open to** Python and Generative AI roles, remote or with relocation. Available immediately.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark.svg">
-  <img alt="By the numbers: 230+ IPOs covered by IndiPulse, 66 tests gate every deploy, 28 containers run day to day, under 3 dollars total AI spend across 480+ calls." src="./assets/numbers-light.svg" width="100%">
-</picture>
-
 ## What I'm building now
 
 The code for these is private. I'm happy to walk through any of them.
 
 **IndiPulse** · live, invite-only · `FastAPI` `asyncio` `SQLite` `Claude API` `Docker`<br>
-A research app that explains Indian IPOs in plain English, Hindi and Gujarati. Background workers pull NSE, BSE and SEBI data every five minutes. Summaries and red-flag checks are written with the Claude API, and every figure and quote is verified in code against the prospectus. Each push runs 66 tests in an isolated container and rolls back on a failed health check.
+A research app that explains Indian IPOs in plain English, Hindi and Gujarati. Background workers pull NSE, BSE and SEBI data every five minutes, covering 230+ IPOs. Summaries and red-flag checks are written with the Claude API, with every figure and quote verified in code against the prospectus, and budgets and rate limits have kept total AI spend under $3 across 480+ calls. Each push runs 66 tests in an isolated container and rolls back on a failed health check.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/indipulse-dark.svg">
+  <img alt="How IndiPulse works: NSE, BSE and SEBI sources, async workers every 5 minutes, SQLite holding 230+ IPOs, budget and rate limits, Claude API summaries and red-flag checks, figures and quotes verified in code against the prospectus, then an invite-only web app in English, Hindi and Gujarati. 66 tests gate every deploy." src="./assets/indipulse-light.svg" width="100%">
+</picture>
 
 **Agentic Prompt Engineering Platform** · `LangGraph` `Pinecone` `Redis` `LangSmith`<br>
 A LangGraph agent that turns a rough idea into a tested, structured prompt in seven stages, with human-in-the-loop pauses and Redis checkpointing. Normal, edge-case and prompt-injection tests are written before drafting, then graded by code checks and a cross-provider LLM judge that must cite evidence.
